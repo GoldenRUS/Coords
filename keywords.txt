@@ -1,0 +1,11 @@
+Coords KEYWORD1
+toString KEYWORD2
+toDouble KEYWORD2
+toByteArray KEYWORD2
+fromByteArray KEYWORD2
+getValue KEYWORD2
+getDivisor KEYWORD2
+getHemisphere KEYWORD2
+isLongitude KEYWORD2
+setHemisphere KEYWORD2
+setIsLongitude KEYWORD2
